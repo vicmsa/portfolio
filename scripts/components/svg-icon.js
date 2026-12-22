@@ -76,18 +76,26 @@ class SvgIcon extends HTMLElement {
         return;
       }
 
-      // Add "aria-hidden" and "aria-label" attributes
+      // Add "aria-hidden", "aria-label" and "role" attributes
       const parser = new DOMParser();
       const doc = parser.parseFromString(svg, "image/svg+xml");
       const svgElement = doc.querySelector("svg");
 
       if (svgElement) {
+        const ariaHidden = this.getAttribute("aria-hidden");
+        const ariaLabel = this.getAttribute("aria-label");
+        const role = this.getAttribute("role");
 
-        svgElement.setAttribute("aria-hidden", this.getAttribute("aria-hidden") ?? "true");
+        if (ariaHidden === 'true' || ariaHidden === 'false') { // valid boolean string
+          svgElement.setAttribute("aria-hidden", ariaHidden);
+        }
 
-        if (this.hasAttribute("aria-label")) {
-          svgElement.setAttribute("aria-label", this.getAttribute("aria-label"));
-          svgElement.setAttribute("role", "img");
+        if (ariaLabel) {
+          svgElement.setAttribute("aria-label", ariaLabel);
+        }
+
+        if (role) {
+          svgElement.setAttribute("role", role);
         }
 
         svg = svgElement.outerHTML;
