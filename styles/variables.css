@@ -1,0 +1,57 @@
+:root {
+  /* Home page */
+  --color-background-primary: #172126;
+  --color-background-secondary: #384742;
+  --color-text-primary: #FFF9ED;
+  --color-text-highlight: #1996A4;
+
+  --color-background-primary-internal: #FFF9ED;
+  --color-background-secondary-internal: #EEF1EB;
+  --color-text-primary-internal: #172126;
+  --color-text-highlight-internal: #12707B;
+
+  /* Border radius */
+  --border-radius-sm: 5px;
+  --border-radius-md: 10px;
+  --border-radius-lg: 15px;
+
+  /* Border width */
+  --border-width-sm: 0.8px;
+
+  /* Border style */
+  --border-style: dashed;
+
+
+  /* Typografy */
+  --font-face: "Rubik", sans-serif;
+
+  /* Font size */
+  --font-size-title-xxl: 48px;
+  --font-size-title-xl: 42px;
+  --font-size-title-l: 38px;
+  --font-size-title-md: 32px;
+  --font-size-title-m: 24px;
+  --font-size-title-sm: 20px;
+  --font-size-text-l: 18px;
+  --font-size-text-m: 16px;
+  --font-size-text-s: 13.3px;
+
+
+  /* Font weight */
+  --font-weight-bold: 700;
+  --font-weight-semibold: 600;
+  --font-weight-medium: 500;
+  --font-weight-regular: 400;
+
+  /* Font height */
+  --font-height-lg: 1.5;
+  /* 150% */
+  --font-height-md: 1.35;
+  /* 135% */
+  --font-height-sm: 1.2;
+  /* 120% */
+
+  /* Line height */
+  --line-height-title: 1.2em;
+  --line-height-body: 0.06em;
+}

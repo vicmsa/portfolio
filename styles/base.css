@@ -1,0 +1,11 @@
+.title-xxl-regular {
+  font-size: var(--font-size-title-xxl);
+  font-weight: var(--font-weight-regular);
+  line-height: var(--line-height-title);
+}
+
+.title-xl-bold {
+  font-size: var(--font-size-title-xl);
+  font-weight: var(--font-weight-bold);
+  line-height: var(--line-height-title);
+}
