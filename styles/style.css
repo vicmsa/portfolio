@@ -1,17 +1,15 @@
 body {
   font-family: var(--font-face);
-  font-optical-sizing: auto;
   font-weight: var(--font-weight-regular);
-  font-style: normal;
-  background-color: var(--color-background-primary);
-  color: var(--color-text-primary);
+  background-color: var(--dark);
+  color: var(--light);
   margin: 0;
   padding: 0;
   font-size: var(--font-size-text-m);
 
   &.internal-page {
-    background-color: var(--color-background-primary-internal);
-    color: var(--color-text-primary-internal);
+    background-color: var(--light);
+    color: var(--dark);
   }
 }
 
