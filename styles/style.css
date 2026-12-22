@@ -1,0 +1,22 @@
+body {
+    font-family: "Rubik", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: regular;
+    font-style: normal;
+    font-family: 'Inter', sans-serif;
+    background-color: #172126;
+    color: #FFF9ED;
+    margin: 0;
+    padding: 0;
+}
+
+.sr-only {
+    position: absolute;
+    left: -10000px;
+    top: auto;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+}
+
+
