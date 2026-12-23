@@ -64,6 +64,9 @@ class SvgIcon extends HTMLElement {
       case "linkedin":
         fileName = "icon-linkedin-filled";
         break;
+      case "menu":
+        fileName = "icon-menu";
+        break;
       default:
         fileName = null;
     }
