@@ -22,10 +22,6 @@ a {
 header {
   &.page-header {
     a {
-      line-height: var(--line-height-body);
-      font-size: var(--font-size-text-m);
-      font-weight: var(--font-weight-regular);
-      letter-spacing: var(--letter-spacing-body);
       text-decoration: none;
 
       &:hover {
@@ -51,8 +47,8 @@ header {
         align-items: center;
         justify-content: flex-end;
         gap: var(--container-padding-inline);
-        margin: 0;
-        padding: 0;
+        margin-block: 0;
+        padding-inline: 0;
       }
     }
   }
@@ -83,21 +79,29 @@ footer {
         align-items: center;
         row-gap: 16px;
         column-gap: var(--container-padding-inline);
-      }
 
-      .flex-line {
-        display: flex;
-        align-items: center;
-        gap: 16px;
+        ul {
+          list-style: none;
+          display: flex;
+          align-items: center;
+          margin-block: 0;
+          padding-inline: 0;
 
-        .separator {
-          display: inline-block;
-          width: 2px;
-          height: 18px;
-          background-color: currentColor;
+          li {
+            &:not(:first-child) {
+              &:before {
+                display: inline-block;
+                margin-inline: 16px;
+                width: 2px;
+                height: 18px;
+                vertical-align: middle;
+                background-color: currentColor;
+                content: "";
+              }
+            }
+          }
         }
       }
-
     }
 
     .bottom-content {
@@ -114,7 +118,16 @@ footer {
         display: flex;
         align-items: center;
         justify-content: center;
-        gap: 8px;
+
+        &>p {
+          &:not(:first-child) {
+            &:before {
+              display: inline-block;
+              margin-inline: 8px;
+              content: "|";
+            }
+          }
+        }
       }
     }
   }
