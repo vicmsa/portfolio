@@ -1,0 +1,46 @@
+/** Color adjustments only */
+body {
+  background-color: var(--dark);
+  color: var(--light);
+}
+
+/** Color adjustments only */
+footer {
+  &.page-footer {
+    background-color: var(--light);
+    color: var(--dark);
+
+    .bottom-content {
+      border-top-color: var(--dark);
+    }
+  }
+}
+
+section {
+  &.profile-section {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: var(--container-padding-inline);
+    padding-block: 114px;
+
+    p {
+      margin-block: 0;
+      max-width: 628px;
+    }
+
+    h2 {
+      margin-block-start: 0;
+      margin-block-end: var(--container-padding-inline);
+
+      &>p {
+        max-width: 692px;
+      }
+    }
+  }
+
+  &.work-section {
+    padding-block-start: 0;
+    padding-block-end: 132px;
+  }
+}

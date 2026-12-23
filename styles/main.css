@@ -1,9 +1,9 @@
 body {
-  background-color: var(--dark);
+  background-color: var(--light);
   margin: 0;
   padding-block: 0;
   line-height: var(--line-height-body);
-  color: var(--light);
+  color: var(--secondary-dark);
   font-family: var(--font-face);
   font-size: var(--font-size-text-m);
   font-weight: var(--font-weight-regular);
@@ -58,39 +58,10 @@ header {
   }
 }
 
-section {
-  &.profile-section {
-    display: flex;
-    align-items: flex-start;
-    justify-content: space-between;
-    gap: var(--container-padding-inline);
-    padding-block: 114px;
-
-    p {
-      margin-block: 0;
-      max-width: 628px;
-    }
-
-    h2 {
-      margin-block-start: 0;
-      margin-block-end: var(--container-padding-inline);
-
-      &>p {
-        max-width: 692px;
-      }
-    }
-  }
-
-  &.work-section {
-    padding-block-start: 0;
-    padding-block-end: 132px;
-  }
-}
-
 footer {
   &.page-footer {
-    background-color: var(--light);
-    color: var(--dark);
+    background-color: var(--secondary-dark);
+    color: var(--light);
 
     .top-content {
       padding-block-start: 90px;
@@ -132,7 +103,7 @@ footer {
     .bottom-content {
       border-top-width: var(--border-width-sm);
       border-top-style: var(--border-style);
-      border-top-color: var(--dark);
+      border-top-color: var(--light);
       padding-block: 8px;
 
       p {

@@ -2,6 +2,11 @@
   /* Colors */
   --light: #FFF9ED;
   --dark: #172126;
+  --secondary-light: #EEF1EB;
+  --secondary-dark: #293B3D;
+  --theme-color-01: #12707B;
+  --theme-color-02: #F55D2F;
+  --theme-color-03: #731AB7;
 
   /* Common measurements */
   --container-max-width: 1064px;
