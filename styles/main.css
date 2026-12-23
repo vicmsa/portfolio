@@ -40,21 +40,21 @@ header {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: var(--container-padding-inline);
+      gap: var(--container-padding);
       padding-block: 30px;
 
       &>ul {
         list-style: none;
         display: flex;
         align-items: center;
-        gap: var(--container-padding-inline);
+        gap: var(--container-padding);
         margin-block: 0;
         padding-inline: 0;
 
         &>div {
           display: flex;
           align-items: center;
-          gap: var(--container-padding-inline);
+          gap: var(--container-padding);
         }
       }
     }
@@ -126,7 +126,7 @@ footer {
         grid-template-columns: 1fr auto 1fr;
         align-items: center;
         row-gap: 16px;
-        column-gap: var(--container-padding-inline);
+        column-gap: var(--container-padding);
 
         ul {
           list-style: none;
@@ -181,6 +181,42 @@ footer {
   }
 }
 
+@media (max-width: 768px) {
+  footer {
+    &.page-footer {
+      .top-content {
+        padding-block: var(--container-padding);
+
+        h2 {
+          margin-block-end: var(--container-padding);
+        }
+
+        .contact-info {
+          grid-template-columns: 1fr 1fr;
+          align-items: flex-start;
+        }
+      }
+
+      .bottom-content {
+        padding-block: var(--container-padding);
+
+        .copyright {
+          flex-direction: column;
+          gap: 8px;
+
+          &>p {
+            &:not(:first-child) {
+              &:before {
+                display: none;
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
+
 @media (max-width: 640px) {
   header {
     &.page-header {
@@ -201,7 +237,7 @@ footer {
           border-bottom-color: var(--secondary-light);
           background-color: var(--light);
           padding-block: 40px;
-          padding-inline: var(--container-padding-inline);
+          padding-inline: var(--container-padding);
 
           &>li,
           &>div {
@@ -215,6 +251,17 @@ footer {
               margin-block-end: 22px;
             }
           }
+        }
+      }
+    }
+  }
+
+  footer {
+    &.page-footer {
+      .top-content {
+        .contact-info {
+          grid-template-columns: 1fr;
+          row-gap: var(--container-padding);
         }
       }
     }

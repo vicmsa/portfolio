@@ -12,7 +12,7 @@
 .container {
   margin: 0 auto;
   max-width: var(--container-max-width);
-  padding-inline: var(--container-padding-inline);
+  padding-inline: var(--container-padding);
 }
 
 /* Text variants */
@@ -266,4 +266,14 @@
   font-weight: var(--font-weight-regular);
   line-height: var(--line-height-body);
   letter-spacing: var(--letter-spacing-body);
+}
+
+@media (max-width: 640px) {
+  .title-xxl {
+    font-size: var(--font-size-title-l);
+  }
+
+  .title-s {
+    font-size: var(--font-size-title-xs);
+  }
 }
