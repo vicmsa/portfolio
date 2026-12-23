@@ -67,6 +67,9 @@ class SvgIcon extends HTMLElement {
       case "menu":
         fileName = "icon-menu";
         break;
+      case "close":
+        fileName = "icon-close";
+        break;
       default:
         fileName = null;
     }
