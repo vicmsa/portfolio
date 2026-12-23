@@ -4,13 +4,12 @@
   --dark: #172126;
   --secondary-light: #EEF1EB;
   --secondary-dark: #293B3D;
-  --theme-color-01: #12707B;
-  --theme-color-02: #F55D2F;
-  --theme-color-03: #731AB7;
+  --tertiary-dark: #384742;
 
   /* Common measurements */
   --container-max-width: 1064px;
-  --container-padding-inline: 28px;
+  --container-padding-inline: 24px;
+  --container-padding-inline-negative: -24px;
 
   /* Border radius */
   --border-radius-sm: 5px;
@@ -18,10 +17,12 @@
   --border-radius-lg: 15px;
 
   /* Border width */
-  --border-width-sm: 0.8px;
+  --border-width-s: 0.8px;
+  --border-width-m: 1px;
 
   /* Border style */
-  --border-style: dashed;
+  --border-style-dashed: dashed;
+  --border-style-solid: solid;
 
   /* Typography */
   --font-face: "Rubik", sans-serif;
@@ -53,4 +54,11 @@
   /* Letter space */
   --letter-space-title: 1.2em;
   --letter-space-body: 0.06em;
+
+  /* Breakpoints */
+  --breakpoint-xxs: 480px;
+  --breakpoint-xs: 576px;
+  --breakpoint-s: 640px;
+  --breakpoint-m: 768px;
+  --breakpoint-l: 1024px;
 }

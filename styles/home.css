@@ -16,6 +16,20 @@ footer {
   }
 }
 
+@media (max-width: 640px) {
+  header {
+    &.page-header {
+      nav {
+        &>ul {
+          border-top-color: var(--tertiary-dark);
+          border-bottom-color: var(--tertiary-dark);
+          background-color: var(--dark);
+        }
+      }
+    }
+  }
+}
+
 section {
   &.profile-section {
     display: flex;

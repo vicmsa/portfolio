@@ -8,6 +8,7 @@
   <meta name="description"
     content="Victoria Morais Santos portfolio as a digital accessibility specialist. She is an accessibility specialist with UX UI and development skills.">
   <meta name="author" content="Victoria Morais Santos">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap"
@@ -17,41 +18,45 @@
   <link rel="stylesheet" href="/styles/main.css">
   <link rel="stylesheet" href="/styles/home.css">
   <script type="module" src="/scripts/components/svg-icon.js"></script>
+  <script src="/scripts/navigation.js" defer></script>
 </head>
 
 <body>
   <header class="page-header">
     <div class="container">
       <a href="#main-content" class="sr-only">Skip to content</a>
-      <nav aria-label="Main">
+      <nav aria-label="Main" id="main-navigation">
         <a href="/">
           <h1 class="body-m-bold"><span class="sr-only">Victoria Morais' </span>Portfolio</h1>
         </a>
-        <ul>
-          <button class="menu-toggle" aria-expanded="false">
-            <span>Menu</span>
-            <svg-icon name="menu" aria-hidden="true" size="24"></svg-icon>
-          </button>
+        <button class="menu-toggle hidden body-m-bold" aria-expanded="true" aria-controls="navigation-menu">
+          <span>Menu</span>
+          <svg-icon name="menu" aria-hidden="true" size="44"></svg-icon>
+          <svg-icon name="close" aria-hidden="true" size="44"></svg-icon>
+        </button>
+        <ul id="navigation-menu">
           <li><a href="/about">About</a></li>
           <li><a href="/work">Work</a></li>
           <li>
             <a href="/documents/Resume-VictoriaMoraisSantos-21122026.pdf" target="_blank">Resume
-              <svg-icon name="external-link" aria-label="open a new page" size="24"></svg-icon>
+              <svg-icon name="external-link" aria-label="Open in a new tab" size="24"></svg-icon>
             </a>
           </li>
           <li><a href="/contact">Contact</a></li>
-          <li>
-            <a href="https://github.com/vicmsa" target="_blank">
-              <span class="sr-only">Github</span>
-              <svg-icon name="github" size="24"></svg-icon>
-            </a>
-          </li>
-          <li>
-            <a href="www.linkedin.com/in/victoria-morais" target="_blank">
-              <span class="sr-only">Linkedin</span>
-              <svg-icon name="linkedin" size="24"></svg-icon>
-            </a>
-          </li>
+          <div>
+            <li>
+              <a href="https://github.com/vicmsa" target="_blank">
+                <span class="sr-only">Github</span>
+                <svg-icon name="github" aria-hidden="true" size="24"></svg-icon>
+              </a>
+            </li>
+            <li>
+              <a href="https://www.linkedin.com/in/victoria-morais" target="_blank">
+                <span class="sr-only">Linkedin</span>
+                <svg-icon name="linkedin" aria-hidden="true" size="24"></svg-icon>
+              </a>
+            </li>
+          </div>
         </ul>
       </nav>
     </div>

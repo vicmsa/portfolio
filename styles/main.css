@@ -21,6 +21,8 @@ a {
 
 header {
   &.page-header {
+    position: relative;
+
     a {
       text-decoration: none;
 
@@ -45,10 +47,56 @@ header {
         list-style: none;
         display: flex;
         align-items: center;
-        justify-content: flex-end;
         gap: var(--container-padding-inline);
         margin-block: 0;
         padding-inline: 0;
+
+        &>div {
+          display: flex;
+          align-items: center;
+          gap: var(--container-padding-inline);
+        }
+      }
+    }
+
+    .menu-toggle {
+      grid-area: button;
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      border: none;
+      background: none;
+      color: currentColor;
+      cursor: pointer;
+
+      svg-icon {
+        &[name="menu"] {
+          display: none;
+        }
+
+        &[name="close"] {
+          display: inline-block;
+        }
+      }
+
+      &[aria-expanded="false"] {
+        svg-icon {
+          &[name="menu"] {
+            display: inline-block;
+          }
+
+          &[name="close"] {
+            display: none;
+          }
+        }
+
+        &+ul {
+          display: none;
+        }
+      }
+
+      &.hidden {
+        display: none;
       }
     }
   }
@@ -105,8 +153,8 @@ footer {
     }
 
     .bottom-content {
-      border-top-width: var(--border-width-sm);
-      border-top-style: var(--border-style);
+      border-top-width: var(--border-width-s);
+      border-top-style: var(--border-style-dashed);
       border-top-color: var(--light);
       padding-block: 8px;
 
@@ -125,6 +173,46 @@ footer {
               display: inline-block;
               margin-inline: 8px;
               content: "|";
+            }
+          }
+        }
+      }
+    }
+  }
+}
+
+@media (max-width: 640px) {
+  header {
+    &.page-header {
+      nav {
+        padding-block: 20px;
+
+        &>ul {
+          position: absolute;
+          top: 100%;
+          left: 0;
+          width: 100%;
+          display: block;
+          border-top-width: var(--border-width-m);
+          border-top-style: var(--border-style-solid);
+          border-top-color: var(--secondary-light);
+          border-bottom-width: var(--border-width-m);
+          border-bottom-style: var(--border-style-solid);
+          border-bottom-color: var(--secondary-light);
+          background-color: var(--light);
+          padding-block: 40px;
+          padding-inline: var(--container-padding-inline);
+
+          &>li,
+          &>div {
+            margin-block: 28px;
+
+            &:first-child {
+              margin-block-start: 22px;
+            }
+
+            &:last-child {
+              margin-block-end: 22px;
             }
           }
         }
