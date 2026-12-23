@@ -12,67 +12,73 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap"
     rel="stylesheet">
-  <link rel="stylesheet" href="styles/style.css">
-  <link rel="stylesheet" href="styles/base.css">
   <link rel="stylesheet" href="styles/variables.css">
+  <link rel="stylesheet" href="styles/helpers.css">
+  <link rel="stylesheet" href="styles/main.css">
   <script type="module" src="/scripts/components/svg-icon.js"></script>
 </head>
 
 <body>
-  <header>
-    <a href="#main-content">Skip to content</a>
-    <nav aria-label="Main">
-      <ul>
-        <li><a href="/">
-            <h1><span class="sr-only">Victoria Morais's </span>PORTFOLIO</h1>
-          </a></li>
-        <li>
-          <a href="documents/Resume-VictoriaMoraisSantos-21122026.pdf" target="_blank">Resume
-            <svg-icon name="external-link" aria-label="open a new page" size="24"></svg-icon>
-          </a>
-        </li>
-        <li><a href="work">Work</a></li>
-        <li><a href="about">About</a></li>
-        <li><a href="contact">Contact</a></li>
-        <li>
-          <a href="https://github.com/vicmsa" target="_blank">
-            <span class="sr-only">Github</span>
-            <svg-icon name="github" size="24"></svg-icon>
-          </a>
-        </li>
-        <li>
-          <a href="www.linkedin.com/in/victoria-morais" target="_blank">
-            <span class="sr-only">Linkedin</span>
-            <svg-icon name="linkedin" size="24"></svg-icon>
-          </a>
-        </li>
-      </ul>
-    </nav>
+  <header class="page-header">
+    <div class="container">
+      <a href="#main-content" class="sr-only">Skip to content</a>
+      <nav aria-label="Main">
+        <a href="/">
+          <h1 class="body-m-bold"><span class="sr-only">Victoria Morais' </span>Portfolio</h1>
+        </a>
+        <ul>
+          <li>
+            <a href="documents/Resume-VictoriaMoraisSantos-21122026.pdf" target="_blank">Resume
+              <svg-icon name="external-link" aria-label="open a new page" size="24"></svg-icon>
+            </a>
+          </li>
+          <li><a href="work">Work</a></li>
+          <li><a href="about">About</a></li>
+          <li><a href="contact">Contact</a></li>
+          <li>
+            <a href="https://github.com/vicmsa" target="_blank">
+              <span class="sr-only">Github</span>
+              <svg-icon name="github" size="24"></svg-icon>
+            </a>
+          </li>
+          <li>
+            <a href="www.linkedin.com/in/victoria-morais" target="_blank">
+              <span class="sr-only">Linkedin</span>
+              <svg-icon name="linkedin" size="24"></svg-icon>
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </div>
   </header>
   <main id="main-content">
-    <section aria-labelledby="apresentation">
-      <h2 id="apresentation">
-        <p class="title-sm-regular">Hello! I’m Victoria Morais,</p>
-        <p class="title-xxl-regular">an accessibility specialist with multidisciplinary skills.</p>
-      </h2>
-      <p class="title-s-regular">With over 10 years of experience in development, user experience, and accessibility I
-        recently worked at
-        <abbr title="Agência para a Reforma Tecnológica do Estado">ARTE</abbr>, contributing to the
-        accessibility
-        audits of websites and applications for the Portuguese Usability and Accessibility Seal.
-      </p>
-      <img src="images/profile-picture.png"
-        alt="Victoria is a white woman with long, dark highlighted hair and brown eyes. She is smiling directly at the camera."
-        width="auto" height="auto"></img>
+    <section class="container profile-section" aria-labelledby="profile">
+      <div>
+        <h2 id="profile">
+          <p class="title-s">Hello! I’m Victoria Morais,</p>
+          <p class="title-xxl">an accessibility specialist with multidisciplinary skills.</p>
+        </h2>
+        <p class="title-xs">With over 10 years of experience in development, user experience, and accessibility I
+          recently worked at
+          <abbr title="Agência para a Reforma Tecnológica do Estado" lang="pt">ARTE</abbr>, contributing to the
+          accessibility
+          audits of websites and applications for the Portuguese Usability and Accessibility Seal.
+        </p>
+      </div>
+      <div>
+        <img src="images/profile-picture.png"
+          alt="Victoria is a white woman with long, dark highlighted hair and brown eyes. She is smiling directly at the camera."
+          width="302" height="302"></img>
+      </div>
     </section>
-    <section aria-labelledby="work">
-      <h2 id="work" class="title-l-regular">My work</h2>
-      <p class="title-s-regular">Here, are some projects that I'm most proud of:</p>
+    <section class="container work-section" aria-labelledby="work">
+      <h2 id="work" class="title-l">My work</h2>
+      <p class="title-xs">Here, are some projects that I'm most proud of:</p>
       <div>
         <div>
-          <span class="body-sm-regular">Accessibility</span>
+          <span class="body-m">Accessibility</span>
           <h3 class="title-m-semibold">Supporting teams to create accessible websites and applications</h3>
-          <p class="body-l-regular">Auditing websites and applications ensuring the standards of Portugal Seal of
+          <p class="body-l">Auditing websites and applications ensuring the standards of Portugal Seal of
             Accessibility and EN 301 549.
           </p>
           <svg-icon name="forward" aria-hidden="true" size="24"></svg-icon>
@@ -81,9 +87,9 @@
       </div>
       <div>
         <div>
-          <span class="body-sm-regular">Design UX UI</span>
+          <span class="body-m">Design UX UI</span>
           <h3 class="title-m-semibold">Improving the household appliances services</h3>
-          <p class="body-l-regular">Helping users to search for a technical assistance for their household appliances.
+          <p class="body-l">Helping users to search for a technical assistance for their household appliances.
           </p>
           <svg-icon name="forward" aria-hidden="true" size="24"></svg-icon>
         </div>
@@ -91,31 +97,44 @@
       </div>
       <div>
         <div>
-          <span class="body-sm-regular">UX Research</span>
+          <span class="body-m">UX Research</span>
           <h3 class="title-m-semibold">Exploring the ecommerce experience</h3>
-          <p class="body-l-regular">How can we help users to receive their deliveries without problems?
+          <p class="body-l">How can we help users to receive their deliveries without problems?
           </p>
           <svg-icon name="forward" aria-hidden="true" size="24"></svg-icon>
         </div>
         <div><img src="images/vupt-capa.png" alt="Project for Vupt" width="auto" height="auto"></img></div>
       </div>
     </section>
-    <footer>
-      <h2 class="title-l-medium">Thanks for passing by, let's chat!</h2>
-      <div>
-        <h3 class="title-sm-regular">Contact me</h3>
-        <a href="mailto:victoria.morais.santos@gmail.com">victoria.morais.santos@gmail.com</a>
+    <footer class="page-footer">
+      <div class="container top-content">
+        <h2 class="title-l-medium">Thanks for passing by, let's chat! 😉</h2>
+        <div class="contact-info">
+          <div>
+            <h3 class="title-s">Contact me</h3>
+            <div class="body-m">
+              <a href="mailto:victoria.morais.santos@gmail.com">victoria.morais.santos@gmail.com</a>
+            </div>
+          </div>
+          <div>
+            <h3 class="title-s">Let's connect</h3>
+            <div class="flex-line body-m">
+              <a href="documents/Resume-VictoriaMoraisSantos-21122026.pdf"
+                download="Resume-VictoriaMoraisSantos-21122026.pdf">Resume</a>
+              <div class="separator" aria-hidden="true"></div>
+              <a href="https://www.linkedin.com/in/victoria-morais-santos/" target="_blank">LinkedIn</a>
+              <div class="separator" aria-hidden="true"></div>
+              <a href="https://github.com/victoria-morais-santos" target="_blank">GitHub</a>
+            </div>
+          </div>
+        </div>
       </div>
-      <div>
-        <h3 class="title-sm-regular">Let's connect</h3>
-        <a href="documents/Resume-VictoriaMoraisSantos-21122026.pdf"
-          download="Resume-VictoriaMoraisSantos-21122026.pdf">Resume</a>
-        <a href="https://www.linkedin.com/in/victoria-morais-santos/" target="_blank">LinkedIn</a>
-        <a href="https://github.com/victoria-morais-santos" target="_blank">GitHub</a>
-      </div>
-      <div>
-        <p class="body-sm-regular">@ 2027 Victoria Morais</p>
-        <p class="body-sm-regular">made with ❤️️ and a lot of chocolate</p>
+      <div class="bottom-content">
+        <div class="container copyright body-s">
+          <p>@ 2027 Victoria Morais</p>
+          <span aria-hidden="true">|</span>
+          <p>made with ❤️️ and a lot of chocolate</p>
+        </div>
       </div>
     </footer>
   </main>

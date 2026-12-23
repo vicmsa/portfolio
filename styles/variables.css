@@ -3,6 +3,10 @@
   --light: #FFF9ED;
   --dark: #172126;
 
+  /* Common measurements */
+  --container-max-width: 1064px;
+  --container-padding-inline: 28px;
+
   /* Border radius */
   --border-radius-sm: 5px;
   --border-radius-md: 10px;
@@ -22,8 +26,8 @@
   --font-size-title-xl: 42px;
   --font-size-title-l: 38px;
   --font-size-title-m: 32px;
-  --font-size-title-sm: 24px;
-  --font-size-title-s: 20px;
+  --font-size-title-s: 24px;
+  --font-size-title-xs: 20px;
   --font-size-text-l: 18px;
   --font-size-text-m: 16px;
   --font-size-text-s: 13.3px;
@@ -36,9 +40,9 @@
   --font-weight-regular: 400;
 
   /* Line height */
-  --line-height-title: 1.5;
+  --line-height-title: 1.2;
   /* 150% */
-  --line-height-body: 1.2;
+  --line-height-body: 1.5;
   /* 120% */
 
   /* Letter space */
