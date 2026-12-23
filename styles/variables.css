@@ -47,9 +47,9 @@
 
   /* Line height */
   --line-height-title: 1.2;
-  /* 150% */
-  --line-height-body: 1.5;
   /* 120% */
+  --line-height-body: 1.5;
+  /* 150% */
 
   /* Letter space */
   --letter-space-title: 1.2em;
