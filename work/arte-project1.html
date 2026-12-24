@@ -15,50 +15,12 @@
   <link rel="stylesheet" href="/styles/variables.css">
   <link rel="stylesheet" href="/styles/helpers.css">
   <link rel="stylesheet" href="/styles/main.css">
+  <script type="module" src="/scripts/components/page-layout.js"></script>
   <script type="module" src="/scripts/components/svg-icon.js"></script>
-  <script src="/scripts/navigation.js" defer></script>
 </head>
 
 <body>
-  <header class="page-header">
-    <div class="container">
-      <a href="#main-content" class="sr-only">Skip to content</a>
-      <nav aria-label="Main" id="main-navigation">
-        <a href="/">
-          <h1 class="body-m-bold"><span class="sr-only">Victoria Morais' </span>Portfolio</h1>
-        </a>
-        <button class="menu-toggle hidden body-m-bold" aria-expanded="true" aria-controls="navigation-menu">
-          <span>Menu</span>
-          <svg-icon name="menu" aria-hidden="true" size="44"></svg-icon>
-          <svg-icon name="close" aria-hidden="true" size="44"></svg-icon>
-        </button>
-        <ul id="navigation-menu">
-          <li><a href="/about">About</a></li>
-          <li><a href="/work">Work</a></li>
-          <li>
-            <a href="/documents/Resume-VictoriaMoraisSantos-21122026.pdf" target="_blank">Resume
-              <svg-icon name="external-link" aria-label="Open in a new tab" size="24"></svg-icon>
-            </a>
-          </li>
-          <li><a href="/contact">Contact</a></li>
-          <div>
-            <li>
-              <a href="https://github.com/vicmsa" target="_blank">
-                <span class="sr-only">Github</span>
-                <svg-icon name="github" aria-hidden="true" size="24"></svg-icon>
-              </a>
-            </li>
-            <li>
-              <a href="https://www.linkedin.com/in/victoria-morais" target="_blank">
-                <span class="sr-only">Linkedin</span>
-                <svg-icon name="linkedin" aria-hidden="true" size="24"></svg-icon>
-              </a>
-            </li>
-          </div>
-        </ul>
-      </nav>
-    </div>
-  </header>
+  <page-header></page-header>
   <main>
     <section aria-labelledby="project-title">
       <div>
@@ -266,40 +228,7 @@
         </div>
       </section>
   </main>
-  <footer class="page-footer">
-    <div class="container top-content">
-      <h2 class="title-l-medium">Thanks for passing by, let's chat! 😉</h2>
-      <div class="contact-info">
-        <div>
-          <h3 class="title-s">Contact me</h3>
-          <div>
-            <a href="mailto:victoria.morais.sa@gmail.com">victoria.morais.sa@gmail.com</a>
-          </div>
-        </div>
-        <div>
-          <h3 class="title-s">Let's connect</h3>
-          <ul>
-            <li>
-              <a href="/documents/Resume-VictoriaMoraisSantos-21122026.pdf"
-                download="Resume-VictoriaMoraisSantos-21122026.pdf">Resume</a>
-            </li>
-            <li>
-              <a href="https://www.linkedin.com/in/victoria-morais-santos/" target="_blank">LinkedIn</a>
-            </li>
-            <li>
-              <a href="https://github.com/victoria-morais-santos" target="_blank">GitHub</a>
-            </li>
-          </ul>
-        </div>
-      </div>
-    </div>
-    <div class="bottom-content">
-      <div class="container copyright body-s">
-        <p>@ 2027 Victoria Morais</p>
-        <p>made with ❤️️ and a lot of chocolate</p>
-      </div>
-    </div>
-  </footer>
+  <page-footer></page-footer>
 </body>
 
 </html>

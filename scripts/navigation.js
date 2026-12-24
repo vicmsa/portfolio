@@ -1,9 +1,9 @@
-document.addEventListener("DOMContentLoaded", () => {
-  const menuToggle = document.querySelector(".menu-toggle");
-  const mainNavigation = document.getElementById("main-navigation");
+export function initializeNavigation(root) {
+  const menuToggle = root.querySelector(".menu-toggle");
+  const mainNavigation = root.querySelector("#main-navigation");
 
   if (!menuToggle || !mainNavigation) {
-    return;
+    throw new Error("Page header is missing its navigation or menu toggle");
   }
 
   const smallScreenMedia = window.matchMedia("(max-width: 640px)");
@@ -17,7 +17,7 @@ document.addEventListener("DOMContentLoaded", () => {
   syncMenu();
 
   smallScreenMedia.addEventListener("change", syncMenu);
-  mainNavigation.addEventListener("click", (event) => {
+  const onClick = (event) => {
     const button = event.target.closest(".menu-toggle");
 
     if (!button) {
@@ -27,5 +27,12 @@ document.addEventListener("DOMContentLoaded", () => {
     const expanded = button.getAttribute("aria-expanded") !== "true";
 
     button.setAttribute("aria-expanded", String(expanded));
-  });
-});
+  };
+
+  mainNavigation.addEventListener("click", onClick);
+
+  return () => {
+    smallScreenMedia.removeEventListener("change", syncMenu);
+    mainNavigation.removeEventListener("click", onClick);
+  };
+}
