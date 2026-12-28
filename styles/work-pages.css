@@ -4,14 +4,22 @@ section {
   &>section {
     margin-block: 74px;
 
-    &:first-child {
+    &>section {
+      h4 {
+        text-transform: uppercase;
+      }
+    }
+  }
+
+  &>h2 {
+    &+section {
       margin-block-start: 34px;
     }
   }
 
-  &>* {
+  &>h3 {
     &+section {
-      margin-block-start: 34px;
+      margin-block-start: 16px;
     }
   }
 

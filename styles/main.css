@@ -121,7 +121,7 @@ header {
 
 footer {
   &.page-footer {
-    background-color: var(--secondary-dark);
+    background-color: var(--dark);
     color: var(--light);
 
     .top-content {
