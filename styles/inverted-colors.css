@@ -1,3 +1,12 @@
+/** Color inversions */
+.highlight {
+  color: var(--highlight-dark);
+}
+
+.highlight-dark {
+  color: var(--highlight);
+}
+
 /** Color adjustments only */
 body {
   background-color: var(--dark);
@@ -12,6 +21,20 @@ footer {
 
     .bottom-content {
       border-top-color: var(--dark);
+    }
+  }
+}
+
+/** Color adjustments only */
+section {
+  .extra-content {
+    background-color: var(--secondary-dark);
+  }
+
+  &.project-contents {
+    &>div {
+      border-left-color: var(--highlight);
+      background-color: var(--secondary-dark);
     }
   }
 }

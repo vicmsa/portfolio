@@ -41,7 +41,7 @@
   --font-size-title-xs: 20px;
   --font-size-text-l: 18px;
   --font-size-text-m: 16px;
-  --font-size-text-s: 13.3px;
+  --font-size-text-s: 14px;
 
 
   /* Font weight */
@@ -56,9 +56,9 @@
   --line-height-body: 1.5;
   /* 150% */
 
-  /* Letter space */
-  --letter-space-title: 1.2em;
-  --letter-space-body: 0.06em;
+  /* Letter spacing */
+  --letter-spacing-title: 1%;
+  --letter-spacing-body: 6%;
 
   /* Breakpoints */
   --breakpoint-xxs: 480px;

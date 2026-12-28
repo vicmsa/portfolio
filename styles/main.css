@@ -10,6 +10,11 @@ body {
   letter-spacing: var(--letter-spacing-body);
 }
 
+* {
+  outline-offset: 2px;
+  outline-color: var(--hover-focus);
+}
+
 h1,
 h2,
 h3,

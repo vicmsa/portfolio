@@ -15,6 +15,7 @@
   <link rel="stylesheet" href="/styles/variables.css">
   <link rel="stylesheet" href="/styles/helpers.css">
   <link rel="stylesheet" href="/styles/main.css">
+  <link rel="stylesheet" href="/styles/work-pages.css">
   <script type="module" src="/scripts/components/page-layout.js"></script>
   <script type="module" src="/scripts/components/svg-icon.js"></script>
 </head>
@@ -22,22 +23,21 @@
 <body>
   <page-header></page-header>
   <main>
-    <section aria-labelledby="project-title">
-      <div>
+    <section class="container project-title" aria-labelledby="project-title">
+      <div class="text-container">
         <h1 id="project-title" class="title-xl-bold">Supporting teams to create accessible websites and applications
         </h1>
-        <p class="body-l-regular">
+        <p class="body-l">
           Auditing websites and applications ensuring the standards of Portugal Seal of Accessibility and EN 301 549
         </p>
       </div>
-      <div><img src="/images/arte01-presentation.png" alt="Project for ARTE: selo de usabilidade e acessibilidade"
-          width="auto" height="auto"></img></div>
+      <div class="image-container">
+        <img src="/images/arte01-presentation.png" alt="Project for ARTE: selo de usabilidade e acessibilidade"></img>
+      </div>
     </section>
-    <section aria-labelledby="in-this-page">
+    <section class="container project-contents" aria-labelledby="in-this-page">
       <div>
         <h2 class="body-m-bold" id="in-this-page">In this page:</h2>
-      </div>
-      <div>
         <ul>
           <li><a href="#overview">Project Overview</a></li>
           <li><a href="#challenge">Accessibility Challenge</a></li>
@@ -46,90 +46,94 @@
         </ul>
       </div>
     </section>
-    <section aria-labelledby="overview">
-      <h2 class="title-m-semibold" id="overview">Project Overview</h2>
-      <div>
+    <section class="container" aria-labelledby="overview">
+      <h2 class="section-title title-m-semibold highlight-dark" id="overview">Project Overview</h2>
+      <div class="grid-content">
         <div>
-          <p class="body-m-regular">
+          <p>
             The Portuguese Accessibility and Usability Seal promotes best practices to make public sector websites and
             applications more accessible to everyone.
           </p>
-          <p class="body-m-regular">
+          <p>
             I was part of the team responsible for managing the entire process, from initial communication with
             applicants to accessibility compliance and the awarding of the seal. I also led a team of nine
             professionals, coordinating task allocation, activities, managing workflows and knowledge trainning.</p>
         </div>
-        <div>
-          <div>
-            <p class="body-m-regular">Project duration: 2 years</p>
-            <p class="body-m-regular">My role: Acessibility coordinator and auditor</p>
-          </div>
+        <div class="extra-content">
+          <p>Project duration: 2 years</p>
+          <p>My role: Accessibility coordinator and auditor</p>
         </div>
       </div>
     </section>
-    <section aria-labelledby="challenge">
-      <h2 class="title-m-semibold" id="challenge">Accessibility Challenge</h2>
-      <div>
+    <section class="container" aria-labelledby="challenge">
+      <h2 class="section-title title-m-semibold highlight-dark" id="challenge">Accessibility Challenge</h2>
+      <div class="grid-content">
         <div>
-          <p class="body-m-regular">Over the past two years, the number of websites and applications applying for the
+          <p>Over the past two years, the number of websites and applications applying for the
             Seal has grown
             exponentially, reaching over 160 applications in 6 months.</p>
-          <p class="body-m-regular">Conducting audits requires a consistent methodology, and the entire process must be
+          <p>Conducting audits requires a consistent methodology, and the entire process must be
             completed within two
             years.</p>
-          <p class="body-m-regular">It was essential to keep the team aligned, ensuring consistency in analysys and
+          <p>It was essential to keep the team aligned, ensuring consistency in analysys and
             communication with all
             applicants while meeting the established deadlines.</p>
         </div>
-        <div>
-          <figure><img src="/images/arte1-board-applications.png" alt="Notion board to manage applications."
-              width="auto" height="auto"></img>
-            <figcaption class="body-m-regular">Board of applications</figcaption>
+        <div class="extra-content compressed">
+          <figure>
+            <img src="/images/arte1-board-applications.png" alt="Notion board to manage applications."></img>
+            <figcaption class="body-s">Board of applications</figcaption>
           </figure>
         </div>
       </div>
     </section>
-    <section aria-labelledby="approach-methodology">
-      <h2 class="title-m-semibold" id="approach-methodology">Approach and Methodology</h2>
+    <section class="container" aria-labelledby="approach-methodology">
+      <h2 class="section-title title-m-semibold highlight-dark" id="approach-methodology">Approach and Methodology</h2>
       <section aria-labelledby="checklists">
         <h3 class="title-s-semibold" id="checklists">Checklists</h3>
-        <div>
-          <p class="body-m-regular">Making websites and applications accessible involves multiple guidelines and best
-            practices, making the
-            process complex and requiring careful attention to detail. </p>
-          <blockquote>Using standardized checklists ensures that all defined accessibility criteria are remembered,
-            reducing the risk of overlooking important requirements and maintaining consistency across audits.
-          </blockquote>
-        </div>
-        <div>
-          <figure><img src="/images/arte1-checklists.png" alt="10 critical aspects checklist for web" width="auto"
-              height="auto"></img>
-            <figcaption><a href="https://amagovpt.github.io/kit-selo/checklists/checklist-10aspetos.html"
-                target="_blank" rel="noopener noreferrer">Accessibility and Usability seal checklists</a></figcaption>
-          </figure>
+        <div class="grid-content">
+          <div>
+            <p>Making websites and applications accessible involves multiple guidelines and best
+              practices, making the
+              process complex and requiring careful attention to detail. </p>
+            <blockquote>Using standardized checklists ensures that all defined accessibility criteria are remembered,
+              reducing the risk of overlooking important requirements and maintaining consistency across audits.
+            </blockquote>
+          </div>
+          <div class="extra-content compressed">
+            <figure>
+              <img src="/images/arte1-checklists.png" alt="10 critical aspects checklist for web"></img>
+              <figcaption class="body-s">
+                <a href="https://amagovpt.github.io/kit-selo/checklists/checklist-10aspetos.html" target="_blank"
+                  rel="noopener noreferrer">Accessibility and Usability seal checklists</a>
+              </figcaption>
+            </figure>
+          </div>
         </div>
       </section>
       <section aria-labelledby="guidelines">
         <h3 class="title-s-semibold" id="guidelines">Guidelines</h3>
-        <div>
-          <p class="body-m-regular">To ensure consistency, we followed ARTE's standardized checklists, based on WCAG
-            guidelines and usability
-            best practices. To obtain the Portuguese Usability and Accessibility Seal, <span
-              class="body-m-bold">applicants had to meet at
-              least 75% of the criteria in each of three checklists: 10 Aspects, Content, Transactions and 10 Critical
-              Mobile Aspects.</span></p>
-        </div>
-        <div>
-          <figure><img src="/images/arte1-quick-guide-w3c-22.png" alt="Criterias for WCAG 2.2" width="auto"
-              height="auto"></img>
-            <figcaption><a href="https://www.w3.org/WAI/WCAG22/quickref/?showtechniques=146#contrast-enhanced"
-                target="_blank" rel="noopener noreferrer"><a
-                  href="https://www.w3.org/WAI/WCAG22/quickref/?showtechniques=146#contrast-enhanced" target="_blank"
-                  rel="noopener noreferrer">Quick Guide to meet WCAG 2.2</a></figcaption>
-          </figure>
+        <div class="grid-content">
+          <div>
+            <p>To ensure consistency, we followed ARTE's standardized checklists, based on WCAG
+              guidelines and usability
+              best practices. To obtain the Portuguese Usability and Accessibility Seal, <span
+                class="body-m-bold">applicants had to meet at
+                least 75% of the criteria in each of three checklists: 10 Aspects, Content, Transactions and 10 Critical
+                Mobile Aspects.</span></p>
+          </div>
+          <div class="extra-content compressed">
+            <figure>
+              <img src="/images/arte1-quick-guide-w3c-22.png" alt="Criterias for WCAG 2.2"></img>
+              <figcaption class="body-s">
+                <a href="https://www.w3.org/WAI/WCAG22/quickref/?showtechniques=146#contrast-enhanced" target="_blank"
+                  rel="noopener noreferrer">Quick Guide to meet WCAG 2.2</a>
+              </figcaption>
+            </figure>
+          </div>
         </div>
       </section>
-      <section aria-labelledby="process">
+      <section class="container" aria-labelledby="process">
         <h3 class="title-s-semibold" id="process">The process</h3>
         <div>
           <div>
@@ -150,7 +154,7 @@
           </div>
         </div>
       </section>
-      <section aria-labelledby="tools">
+      <section class="container" aria-labelledby="tools">
         <h3 class="title-s-semibold" id="tools">Tools</h3>
         <section aria-labelledby="github">
           <h4 class="body-l-regular" id="github">GITHUB</h4>
@@ -200,7 +204,7 @@
           </div>
         </section>
       </section>
-      <section aria-labelledby="results-learnings">
+      <section class="container" aria-labelledby="results-learnings">
         <h2 class="title-m-semibold" id="results-learnings">Results and learnings</h2>
         <div>
           <div>
