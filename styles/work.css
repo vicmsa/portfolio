@@ -3,6 +3,10 @@ h1 {
   margin-block-end: 14px;
 }
 
+h2 {
+  margin-block-start: 12px;
+  margin-block-end: 12px;
+}
 
 section {
   &.container {
@@ -20,14 +24,26 @@ section {
       display: flex;
       flex-direction: column;
       gap: 32px;
-      margin-top: 32px;
+      margin-top: 36px;
 
       .work-grid-card {
         position: relative;
         display: flex;
         align-items: center;
-        gap: 48px;
-        padding: 42px 36px;
+        border: 2px solid var(--secondary-dark);
+        border-radius: var(--border-radius-m);
+        gap: 38px;
+        padding: 42px 34px;
+
+        .tag {
+          padding-block-start: 6px;
+          padding-block-end: 6px;
+          padding-inline-start: 12px;
+          padding-inline-end: 12px;
+          border-radius: var(--border-radius-s);
+          background-color: var(--secondary-dark);
+          color: var(--light);
+        }
 
         a {
           text-decoration: none;
@@ -50,7 +66,7 @@ section {
 
         &:hover,
         &:focus-within {
-          outline: 2px solid var(--hover-focus);
+          outline: 3px solid var(--hover-focus);
           outline-offset: 2px;
           border-radius: var(--border-radius-m);
           color: var(--light);
@@ -90,7 +106,20 @@ section {
           flex-direction: column;
           align-items: stretch;
           gap: 24px;
-          padding: 0;
+          padding-block-start: 24px;
+          padding-block-end: 24px;
+          padding-inline-start: 24px;
+          padding-inline-end: 24px;
+
+          .tag {
+            padding-block-start: 6px;
+            padding-block-end: 6px;
+            padding-inline-start: 12px;
+            padding-inline-end: 12px;
+            border-radius: var(--border-radius-s);
+            background-color: var(--secondary-dark);
+            color: var(--light);
+          }
 
           .grid-image {
             max-width: 100%;
