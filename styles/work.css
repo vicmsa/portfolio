@@ -1,4 +1,17 @@
+h1 {
+  margin-block-start: 14px;
+  margin-block-end: 14px;
+}
+
+
 section {
+  &.container {
+    &.work-section {
+      margin-block-start: 114px;
+      margin-block-end: 114px;
+    }
+  }
+
   &.work-section {
     padding-block-start: 0;
     padding-block-end: 132px;
@@ -31,6 +44,7 @@ section {
             outline: none;
             text-decoration: underline;
             background-color: var(--hover-focus);
+            color: var(--light);
           }
         }
 
@@ -39,6 +53,7 @@ section {
           outline: 2px solid var(--hover-focus);
           outline-offset: 2px;
           border-radius: var(--border-radius-m);
+          color: var(--light);
         }
 
         &>div:first-child {
