@@ -15,6 +15,24 @@
   padding-inline: var(--container-padding);
 }
 
+/* Border variants */
+
+.border-radius-s {
+  border-radius: var(--border-radius-s);
+}
+
+.border-radius-m {
+  border-radius: var(--border-radius-m);
+}
+
+.border-radius-l {
+  border-radius: var(--border-radius-l);
+}
+
+.border-radius-xl {
+  border-radius: var(--border-radius-xl);
+}
+
 /* Text variants */
 .title-xxl-bold {
   font-size: var(--font-size-title-xxl);
