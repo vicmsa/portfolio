@@ -14,12 +14,31 @@ section {
         display: flex;
         align-items: center;
         gap: 48px;
+        padding: 42px 36px;
 
-        a:after {
-          position: absolute;
-          inset: 0;
-          z-index: 1;
-          content: "";
+        a {
+          text-decoration: none;
+
+          &:after {
+            position: absolute;
+            inset: 0;
+            z-index: 1;
+            content: "";
+          }
+
+          &:focus-visible,
+          &:hover {
+            outline: none;
+            text-decoration: underline;
+            background-color: var(--hover-focus);
+          }
+        }
+
+        &:hover,
+        &:focus-within {
+          outline: 2px solid var(--hover-focus);
+          outline-offset: 2px;
+          border-radius: var(--border-radius-m);
         }
 
         &>div:first-child {
@@ -56,10 +75,19 @@ section {
           flex-direction: column;
           align-items: stretch;
           gap: 24px;
+          padding: 0;
 
           .grid-image {
             max-width: 100%;
             max-height: 100%;
+          }
+
+          a:focus-visible,
+          a:hover,
+          a:pressed {
+            outline: none;
+            text-decoration: underline;
+            background-color: var(--hover-focus);
           }
         }
       }
