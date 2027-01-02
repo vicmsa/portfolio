@@ -23,10 +23,15 @@ h5,
 h6,
 p,
 ul,
+ol,
 blockquote {
   margin-block-start: 0;
   margin-block-end: 12px;
   margin-inline: 0;
+}
+
+ol {
+  padding-inline-start: 20px;
 }
 
 blockquote {

@@ -33,7 +33,7 @@ section {
     }
   }
 
-  .extra-content {
+  .additional-content {
     background-color: var(--secondary-dark);
 
     &.bordered {
