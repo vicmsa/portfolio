@@ -46,6 +46,21 @@ header {
       &:hover {
         text-decoration: underline;
       }
+
+      &.skip-link {
+        position: absolute;
+        top: -40px;
+        left: 0;
+        background-color: var(--secondary-dark);
+        color: var(--light);
+        padding-block: 8px;
+        padding-inline: 16px;
+        z-index: 2;
+
+        &:focus {
+          top: 0;
+        }
+      }
     }
 
     h1 {
