@@ -31,16 +31,23 @@ section {
     justify-content: space-between;
     column-gap: 48px;
     row-gap: 32px;
+
+    blockquote {
+      margin-inline-start: 8px;
+      border-left: 3px var(--border-style-solid) var(--highlight-dark);
+      padding-inline-start: 12px;
+    }
   }
 
   .extra-content {
+    border-radius: var(--border-radius-s);
     background-color: var(--secondary-light);
     color: currentColor;
     padding-block: 28px;
-    padding-inline: 40px;
+    padding-inline: 48px;
 
     p {
-      margin-block-end: 8px;
+      vertical-align: middle;
       text-align: center;
     }
 
@@ -58,8 +65,20 @@ section {
       }
     }
 
-    &.compressed {
+    .flex-content {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+    }
+
+    &.image-only {
       padding: 24px;
+    }
+
+    &.bordered {
+      border: 1px solid var(--highlight-dark);
+      background: none;
     }
   }
 
@@ -81,7 +100,7 @@ section {
       }
     }
 
-    .image-container {
+    .image-only {
       flex-shrink: 0;
     }
   }

@@ -27,8 +27,18 @@ footer {
 
 /** Color adjustments only */
 section {
+  .grid-content {
+    blockquote {
+      border-left-color: var(--highlight);
+    }
+  }
+
   .extra-content {
     background-color: var(--secondary-dark);
+
+    &.bordered {
+      border-color: var(--highlight);
+    }
   }
 
   &.project-contents {

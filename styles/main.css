@@ -22,9 +22,21 @@ h4,
 h5,
 h6,
 p,
-ul {
+ul,
+blockquote {
   margin-block-start: 0;
   margin-block-end: 12px;
+  margin-inline: 0;
+}
+
+blockquote {
+  &:before {
+    content: "\201C";
+  }
+
+  &:after {
+    content: "\201D";
+  }
 }
 
 a {
