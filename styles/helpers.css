@@ -312,6 +312,13 @@
 }
 
 @media (max-width: 640px) {
+  .section-title {
+    gap: 6px;
+
+    &:after {
+      flex: 1;
+    }
+  }
 
   .title-xxl-bold,
   .title-xxl-semibold,

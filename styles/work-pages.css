@@ -26,7 +26,6 @@ section {
   .grid-content {
     display: grid;
     grid-template-columns: minmax(320px, 506px) auto;
-    grid-template-rows: auto;
     align-items: start;
     justify-content: space-between;
     column-gap: 48px;
@@ -52,11 +51,12 @@ section {
     }
 
     figure {
-      margin: 0;
+      margin: 0 auto;
+      max-width: 450px;
 
       img {
-        max-width: 450px;
-        max-height: 320px;
+        width: 100%;
+        height: auto;
       }
 
       figcaption {
@@ -102,6 +102,13 @@ section {
 
     .image-only {
       flex-shrink: 0;
+      max-width: 412px;
+      max-height: 320px;
+
+      img {
+        width: 100%;
+        height: auto;
+      }
     }
   }
 
@@ -128,6 +135,67 @@ section {
           list-style-position: inside;
         }
       }
+    }
+  }
+}
+
+@media (max-width: 1024px) {
+  section {
+    margin-block: 80px;
+
+    &>section {
+      margin-block: 54px;
+    }
+
+    &>h2 {
+      &+section {
+        margin-block-start: 24px;
+      }
+    }
+
+    .grid-content {
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      column-gap: 32px;
+      row-gap: 16px;
+    }
+
+    &.project-title {
+      flex-direction: column;
+      gap: 16px;
+      margin-block-start: 112px;
+      margin-block-end: 132px;
+    }
+
+    &.project-contents {
+      margin-block: 72px;
+    }
+  }
+}
+
+@media (max-width: 768px) {
+  section {
+    margin-block: 60px;
+
+    &.project-title {
+      margin-block: 64px;
+    }
+
+    &.project-contents {
+      margin-block: 52px;
+    }
+  }
+}
+
+@media (max-width: 640px) {
+  section {
+    margin-block: 40px;
+
+    &.project-title {
+      margin-block: 48px;
+    }
+
+    &.project-contents {
+      margin-block: 48px;
     }
   }
 }
