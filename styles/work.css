@@ -32,7 +32,7 @@ section {
         align-items: center;
         border: 2px solid var(--secondary-dark);
         border-radius: var(--border-radius-m);
-        gap: 38px;
+        gap: 32px;
         padding: 42px 34px;
 
         .tag {
